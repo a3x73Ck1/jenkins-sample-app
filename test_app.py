@@ -6,7 +6,7 @@ def test_app_starts():
         time.sleep(1)
         with urllib.request.urlopen("http://127.0.0.1:8000/", timeout=5) as r:
             assert r.status == 200
-            assert b"Hello from Jenkins" in r.read()
+            assert b"Hello Your Jenkins CI/CD! Build deployed OK" in r.read()
     finally:
         p.terminate()
         p.wait(timeout=5)
