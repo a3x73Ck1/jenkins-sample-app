@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         APP_NAME = 'sample-app'
-        APP_PORT = '8088'
+        APP_PORT = '8000'
     }
 
     stages {
@@ -39,7 +39,7 @@ pipeline {
                     docker rm -f sample-app || true
                     docker run -d --name sample-app -p 8000:8088 sample-app:latest
                     sleep 2
-                    curl -fs http://127.0.0.1:8088/
+                    curl -fs http://127.0.0.1:8000/
                     echo "DEPLOYED IT"
                 '''
             }
