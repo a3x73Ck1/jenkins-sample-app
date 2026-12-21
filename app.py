@@ -11,4 +11,4 @@ class Handler(BaseHTTPRequestHandler):
         pass
 
 if __name__ == "__main__":
-    HTTPServer(("0.0.0.0", 8088), Handler).serve_forever()
+    HTTPServer(("0.0.0.0", 8000), Handler).serve_forever()
