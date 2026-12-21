@@ -40,7 +40,7 @@ pipeline {
                     docker run -d --name sample-app -p 8000:8000 sample-app:latest
                     sleep 2
                     curl -fs http://127.0.0.1:8000/
-                    echo "DEPLOYED OK"
+                    echo "DEPLOYED IT"
                 '''
             }
         }
