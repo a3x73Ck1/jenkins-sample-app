@@ -1,3 +1,7 @@
+import os
+PORT = int(os.environ.get("PORT", 8000))
+HTTPServer(("0.0.0.0", PORT), Handler).serve_forever()
+
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 class Handler(BaseHTTPRequestHandler):
